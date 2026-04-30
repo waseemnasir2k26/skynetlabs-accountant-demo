@@ -1,0 +1,279 @@
+{
+  "brand": {
+    "name": "SkynetLabs Fractional CFO Demo",
+    "tagline": "Finance leadership for venture-backed and bootstrapped Austin teams"
+  },
+  "niche": "accountant",
+  "niche_label": "Accountant + Fractional CFO",
+  "location": {
+    "city": "Austin",
+    "region": "TX",
+    "country": "US"
+  },
+  "owner": {
+    "name": "Waseem Nasir",
+    "agency": "SkynetLabs",
+    "fiverr_url": "https://www.fiverr.com/agencies/skynetjoellc",
+    "hub_url": "https://skynetjoe.com",
+    "contact_email": "waseembali2k26@gmail.com",
+    "contact_phone": "+1-512-555-0193"
+  },
+  "palette": {
+    "bg": "#FAFAF7",
+    "surface": "#FFFFFF",
+    "ink": "#111111",
+    "accent": "#0B5D3B",
+    "detail": "#C9A227"
+  },
+  "fonts": {
+    "display": "Fraunces",
+    "body": "Inter",
+    "mono": "JetBrains Mono"
+  },
+  "dark_mode": false,
+  "hero": {
+    "kind": "photo",
+    "h1": "Finance leadership, *billed* by the engagement, not the headcount.",
+    "sub": "Fractional CFO and audit-readiness work for Series A through Series C and bootstrapped Austin teams.",
+    "photo_url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1920&auto=format&fit=crop&q=80",
+    "photo_credit": "Photo by Carlos Muza on Unsplash",
+    "overlay": "rgba(250,250,247,0.10)",
+    "focal_point": "center"
+  },
+  "hero_3d": null,
+  "copy": {
+    "primary_cta": "Book a 30-min financial diagnostic →",
+    "primary_cta_href": "#contact",
+    "secondary_cta": "See sample board pack",
+    "secondary_cta_href": "#case-study",
+    "sticky_mobile_bar": "30-min diagnostic — (512) 555-0193"
+  },
+  "trust_strip": [
+    "CPA Licensed (Texas)",
+    "AICPA · Texas Society of CPAs",
+    "Big-4 Alumni Roster",
+    "$340M+ Raised by Clients",
+    "NetSuite · QBO · Xero · Ramp · Brex"
+  ],
+  "service_area": {
+    "primary_city": "Austin, TX",
+    "service_area_cities": [
+      "Downtown Austin, TX",
+      "East Austin, TX",
+      "South Congress, TX",
+      "Zilker, TX",
+      "Bouldin Creek, TX",
+      "Westlake, TX",
+      "Tarrytown, TX",
+      "Hyde Park, TX",
+      "Mueller, TX",
+      "Cedar Park, TX",
+      "Round Rock, TX",
+      "Pflugerville, TX",
+      "Leander, TX",
+      "Lakeway, TX",
+      "Bee Cave, TX",
+      "Dripping Springs, TX",
+      "Buda, TX",
+      "Kyle, TX",
+      "San Marcos, TX",
+      "Georgetown, TX",
+      "Houston, TX",
+      "Dallas, TX",
+      "San Antonio, TX",
+      "Plano, TX",
+      "Frisco, TX",
+      "Denver, CO",
+      "Boulder, CO",
+      "Nashville, TN",
+      "Miami, FL",
+      "New York, NY"
+    ]
+  },
+  "services": [
+    {
+      "slug": "fractional-cfo",
+      "title": "Fractional CFO Engagements",
+      "blurb": "Senior CFO-grade leadership for companies between $1M and $40M ARR — at fractional cost. Monthly board pack, investor reporting, financial-systems oversight, and direct partnership with your CEO and existing finance team. We sign 409As when our economics-and-independence position permits."
+    },
+    {
+      "slug": "fundraise-modeling",
+      "title": "Series A/B Fundraise Modeling",
+      "blurb": "Pitch-deck financials, three-statement model, scenario analysis, and investor Q&A preparation. Our models hold up to diligence — they have closed Series A and B rounds with Sequoia, a16z, Accel, and Bessemer. The math is correct, defensible, and built for the room you are presenting in."
+    },
+    {
+      "slug": "runway-burn",
+      "title": "Cash Runway + Burn Optimization",
+      "blurb": "Weekly cash dashboards, scenario-planned cuts, and runway extension that does not require panic-firing the team in month nine. We have helped 20+ portfolio-stage companies extend runway by 6 to 14 months without compromising the product roadmap."
+    },
+    {
+      "slug": "board-reporting",
+      "title": "Board + Investor Reporting",
+      "blurb": "Monthly investor updates, quarterly board packs, and ad-hoc portfolio company reporting in the formats your investors actually want to read. We have written board packs for funds at every stage and know the difference between informative and performative reporting."
+    },
+    {
+      "slug": "tax-strategy",
+      "title": "Tax Strategy (R&D, QSBS, 1202)",
+      "blurb": "Section 1202 qualified small business stock planning, R&D tax credit qualification, and corporate structure optimization. Most early-stage CEOs do not realize they are sitting on a $5M to $50M lifetime tax exclusion until the exit. We make sure they do — early enough for it to matter."
+    },
+    {
+      "slug": "audit-readiness",
+      "title": "Audit Readiness + Controls",
+      "blurb": "Pre-audit cleanup, control implementation, and audit-firm coordination through Big-4 and tier-2 audit completion. We have prepared companies for Series C, IPO, and acquisition diligence and know what auditors will flag before they flag it."
+    }
+  ],
+  "process": [
+    {
+      "n": 1,
+      "title": "30-min diagnostic",
+      "blurb": "Free initial review of your current financial state, board reporting, and audit posture. Honest read on whether you need full-time, fractional, or just a tax filer."
+    },
+    {
+      "n": 2,
+      "title": "Scoped engagement",
+      "blurb": "Written engagement letter with fixed monthly fee, deliverable cadence, and direct partner contact. No long-term contracts."
+    },
+    {
+      "n": 3,
+      "title": "Onboarding sprint",
+      "blurb": "Two-week financial-systems audit, GAAP cleanup, and first board pack delivered within 30 days of start."
+    },
+    {
+      "n": 4,
+      "title": "Monthly cadence",
+      "blurb": "Monthly close, board pack, and investor update on a fixed cadence. Quarterly strategic reviews with the founding team."
+    }
+  ],
+  "case_study": {
+    "title": "Series A SaaS — Closed $14M Round on the Model We Built",
+    "photo_url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&auto=format&fit=crop&q=80",
+    "quote": "We had bookings momentum but our spreadsheet model would not survive a diligence call. The team rebuilt the three-statement model in two weeks, ran it through eight investor Q&A scenarios, and we closed the Series A at the top of our preferred range with a16z leading. Cleanest fundraise of my career.",
+    "stats": [
+      {
+        "value": "$14M",
+        "label": "Series A closed"
+      },
+      {
+        "value": "2 wks",
+        "label": "Model rebuild timeline"
+      },
+      {
+        "value": "Top of range",
+        "label": "Valuation outcome"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "We had bookings momentum but our spreadsheet model would not have survived diligence. They rebuilt it in two weeks and we closed the Series A at the top of the preferred range. The model still runs the operating finance two years later.",
+      "name": "Mira K.",
+      "role": "Founder + CEO, Series A SaaS",
+      "city": "Austin, TX"
+    },
+    {
+      "quote": "Bootstrapped agency, $4M ARR, considering an acquisition exit. The team cleaned up four years of QBO data, ran a quality-of-earnings analysis, and we closed at 1.4x our initial expectation. They earned their fee on the QofE alone.",
+      "name": "Reid M.",
+      "role": "Founder, Bootstrapped Agency",
+      "city": "Austin, TX"
+    },
+    {
+      "quote": "Mid-flight CFO transition during an investor crisis. The team stepped in for 90 days, ran the board reporting, prepped the runway extension narrative, and stabilized the relationship. Saved us from a panic-fire of senior team.",
+      "name": "Tomás A.",
+      "role": "PE-backed Operating Partner",
+      "city": "Westlake, TX"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Fractional CFO versus controller versus bookkeeper?",
+      "a": "Bookkeeping records transactions. A controller manages the close and basic compliance. A fractional CFO sets financial strategy, manages investor and board relationships, and partners with the CEO on cap-table, fundraising, and exit planning. Most early-stage companies need either a great bookkeeper plus a fractional CFO — not a full-time controller."
+    },
+    {
+      "q": "Pricing model (retainer vs. project)?",
+      "a": "Monthly retainer for fractional CFO engagements ($8,500 to $22,000 depending on scope). Fixed-fee for discrete projects (fundraise modeling, audit readiness, R&D study). No long-term contracts — we earn the next month every month."
+    },
+    {
+      "q": "Software stack you work in?",
+      "a": "NetSuite, QuickBooks Online, Xero, Sage Intacct on the GL side. Ramp and Brex on the corporate-card side. Carta, Pulley, AngelList for cap-table. Mosaic, Causal, Pry for FP&A. We are tool-agnostic but have strong opinions on which stack fits which stage."
+    },
+    {
+      "q": "Min engagement length?",
+      "a": "Three months — long enough to deliver the first board pack and onboarding sprint. After that, month-to-month. The shortest engagement we have run was 90 days for a fundraise sprint; the longest is in year five."
+    },
+    {
+      "q": "Do you sign as 409A signatory?",
+      "a": "Yes, when the engagement scope and our independence permit. Most fractional CFO clients use a third-party 409A provider (Carta, Pulley) and we review the valuation rather than sign it. We can sign for clients without independent valuation when scope permits and disclose the engagement structure to your board."
+    },
+    {
+      "q": "Industries you specialize in?",
+      "a": "B2B SaaS, vertical software, marketplaces, and bootstrapped service businesses. Limited exposure to deep biotech and pure consumer DTC — when those land we refer to specialists. We are honest about scope; we are not a generalist firm pretending to know everyone's industry."
+    },
+    {
+      "q": "Do you handle tax filing or partner with a CPA?",
+      "a": "We partner with a vetted Texas CPA network for tax filing and provide the financial-statement preparation. R&D credit studies and Section 1202 planning are done in-house since they require deep operating-finance involvement, not just tax expertise."
+    },
+    {
+      "q": "Onboarding timeline to first board pack?",
+      "a": "30 days from engagement signature. Two-week financial-systems audit followed by a one-week GAAP cleanup and first close. Board pack delivered the Friday before your next board meeting. We do not over-promise or pad timelines."
+    }
+  ],
+  "lead_magnet": {
+    "title": "The Fractional CFO Engagement Decision Framework",
+    "subtitle": "Six questions every founder should ask before hiring fractional finance leadership. 8 pages.",
+    "cta": "Get the framework →"
+  },
+  "photos": {
+    "hero": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1920&auto=format&fit=crop&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1572021335469-31706a17aaef?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1444653614773-995cb1ef9efa?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=1280&auto=format&fit=crop&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1280&auto=format&fit=crop&q=80"
+    ]
+  },
+  "competitors": [
+    "https://www.vantagecfo.com",
+    "https://darkhorse.cpa/austin-cpa-firm/",
+    "https://www.kept.pro/cfo-services-austin/",
+    "https://fractionalcfoaustin.com",
+    "https://cfohub.com/locations/austin/"
+  ],
+  "anti_patterns": [
+    "Gradient-mesh hero illustration",
+    "Trusted advisor tagline",
+    "Stock photo of handshake-over-laptop"
+  ],
+  "modules": {
+    "booking_calendar": true,
+    "service_area_map": false,
+    "photo_gallery": false,
+    "faq": true,
+    "lead_magnet": true
+  },
+  "contact": {
+    "form_endpoint": "https://api.web3forms.com/submit",
+    "calendly_url": "https://calendly.com/skynetlabs-demo/15min"
+  },
+  "seo": {
+    "title": "Fractional CFO Austin | Series A/B Modeling + Audit Readiness | SkynetLabs",
+    "description": "Fractional CFO and finance leadership for Austin venture-backed and bootstrapped teams. CPA-licensed, AICPA, $340M+ raised by clients.",
+    "keywords": [
+      "fractional cfo austin",
+      "outsourced cfo austin",
+      "series a financial modeling",
+      "audit readiness texas",
+      "r&d tax credit austin"
+    ],
+    "noindex": true
+  },
+  "demo_disclosure": {
+    "enabled": true,
+    "fiverr_cta_url": "https://www.fiverr.com/agencies/skynetjoellc?utm_source=demo&utm_campaign=accountant",
+    "contact_cta_url": "https://skynetjoe.com/contact?utm_source=demo&utm_campaign=accountant",
+    "portfolio_url": "https://skynetjoe.com/portfolio"
+  }
+}
